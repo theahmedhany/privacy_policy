@@ -2,9 +2,9 @@
 
 # Privacy Policy for Rafiq
 
-**Last Updated:** August 19, 2026
+**Last Updated:** August 20, 2026
 
-Rafiq (“we”, “our”, or “us”) is committed to protecting your privacy and ensuring the security of your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you use the Rafiq mobile application (“Application” or “App”) and related educational services.
+Rafiq (“we”, “our”, or “us”) is committed to protecting your privacy and ensuring the security of your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you use the Rafiq mobile application (“Application” or “App”) and related educational e-learning services.
 
 By accessing or using Rafiq, you agree to the terms of this Privacy Policy. If you do not agree with the terms of this Privacy Policy, please do not access or use the Application.
 
@@ -12,16 +12,16 @@ By accessing or using Rafiq, you agree to the terms of this Privacy Policy. If y
 
 ## 1. Information We Collect
 
-We collect information necessary to provide, personalize, and improve our educational and medical e-learning services. The types of data we collect include:
+We collect information necessary to provide, personalize, and improve our academic educational and e-learning services. The types of data we collect include:
 
 ### 1.1 Information You Provide Directly
 
-- **Account & Registration Data:** Full name, email address, phone number, password, educational category (e.g., Medical specialties, Veterinary Medicine, High School), and academic level.
+- **Account & Registration Data:** Full name, email address, phone number, password, educational category, and academic level.
 - **Profile Information:** Profile picture/avatar and personal account preferences.
 - **Educational & Study Data:** Course enrollments, lecture viewing progress, completed lessons, bookmarked favorite courses, interactive quiz attempts and test scores.
 - **AI Study Planner Preferences:** Daily study hour targets, preferred peak focus times (Morning, Afternoon, Evening, Night), target exam dates, custom study notes, and generated study schedules.
 - **Study Annotations & Notes:** Highlights, drawings, underline annotations, and personal study notes created inside PDF documents.
-- **Support & Communication Data:** Messages, inquiries, and payment verification requests submitted via email or direct WhatsApp customer support.
+- **Support & Communication Data:** Messages, inquiries, and purchase verification requests submitted via email or direct customer support.
 
 ---
 
@@ -30,7 +30,7 @@ We collect information necessary to provide, personalize, and improve our educat
 - **Device Information:** Device model, operating system version, unique device identifiers, and network connection status.
 - **Usage & Learning Analytics:** App interactions, feature usage, lecture completion timestamps, session logs, and crash diagnostics.
 - **Push Notification Data:** Firebase Cloud Messaging (FCM) device tokens used to deliver course alerts, lecture updates, and study reminders.
-- **Security & Integrity Data:** System integrity checks (e.g., detection of emulators, rooted devices, or active screen recording sessions) to protect copyrighted medical lectures and ensure platform security.
+- **Security & Integrity Data:** System integrity checks (e.g., detection of emulators, rooted devices, or active screen recording sessions) to protect proprietary educational lectures and ensure platform security.
 
 ---
 
@@ -56,10 +56,10 @@ We use the collected information for the following specific purposes:
 - **Personalized AI Study Planning:** To generate customized study timetables, track study tasks, and provide intelligent learning recommendations.
 - **Progress Tracking & Assessments:** To record lecture completion, evaluate quiz answers, compute test scores, and track academic improvement.
 - **Offline Learning Capabilities:** To store encrypted lecture downloads and PDF files locally on your device for offline access.
-- **Purchase & Payment Processing:** To verify course and bundle enrollment statuses and assist with payment inquiries.
+- **Course Enrollment Verification:** To verify course and bundle enrollment statuses and assist with payment inquiries.
 - **Communications & Reminders:** To send critical account notifications, study schedule reminders, and course updates.
-- **Customer Support:** To troubleshoot technical issues and respond to support inquiries via WhatsApp or email.
-- **Content Protection & Security:** To protect copyrighted medical curriculum materials from unauthorized recording or distribution and to detect fraudulent or abusive activities.
+- **Customer Support:** To troubleshoot technical issues and respond to support inquiries.
+- **Content Protection & Security:** To protect copyrighted curriculum materials from unauthorized recording or distribution and to detect fraudulent or abusive activities.
 
 ---
 
@@ -129,7 +129,7 @@ Depending on your jurisdiction and applicable data protection laws, you may exer
 
 The Application utilizes third-party tools and services:
 - **Google Firebase:** For push notifications and platform analytics.
-- **WhatsApp Support Link:** Facilitates direct customer service and manual payment assistance via WhatsApp Web/App.
+- **WhatsApp Support Link:** Facilitates direct customer service and manual enrollment assistance via WhatsApp Web/App.
 
 These third-party providers have their own independent privacy policies governing their collection and handling of data.
 
@@ -137,7 +137,7 @@ These third-party providers have their own independent privacy policies governin
 
 ## 8. Children’s Privacy
 
-Rafiq is intended for secondary school students, university students, medical practitioners, and adult learners (typically ages 13 and above). We do not knowingly collect personal information from children under the age of 13. If we discover that personal data from a child under 13 has been collected without verifiable parental consent, we will promptly delete that information.
+Rafiq is intended for secondary school students, university students, and adult learners (typically ages 13 and above). We do not knowingly collect personal information from children under the age of 13. If we discover that personal data from a child under 13 has been collected without verifiable parental consent, we will promptly delete that information.
 
 ---
 
